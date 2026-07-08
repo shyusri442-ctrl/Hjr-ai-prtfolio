@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>The Manuscript | Professional Writer's Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,200..900&amp;family=Source+Serif+4:opsz,wght@8..60,400..900&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#342f2b",
+                        "inverse-on-surface": "#f9efe8",
+                        "tertiary": "#242625",
+                        "surface-dim": "#e2d8d2",
+                        "on-secondary-fixed-variant": "#6e3900",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#fcf2eb",
+                        "surface-tint": "#705a49",
+                        "on-surface-variant": "#4e453e",
+                        "on-secondary-fixed": "#2f1500",
+                        "outline": "#80756d",
+                        "tertiary-fixed": "#e3e2e1",
+                        "secondary-fixed": "#ffdcc3",
+                        "on-tertiary-container": "#a5a5a4",
+                        "secondary-fixed-dim": "#ffb77d",
+                        "on-primary-fixed": "#28180b",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c7c6c5",
+                        "surface-bright": "#fff8f5",
+                        "surface-variant": "#eae1da",
+                        "on-background": "#1f1b17",
+                        "background": "#fff8f5",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#4a3728",
+                        "secondary": "#904d00",
+                        "outline-variant": "#d2c4bb",
+                        "primary-fixed": "#fbddc7",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#f6ece6",
+                        "on-secondary-container": "#663500",
+                        "surface": "#fff8f5",
+                        "on-primary-container": "#bba08c",
+                        "on-surface": "#1f1b17",
+                        "primary": "#322214",
+                        "surface-container-high": "#f0e6e0",
+                        "secondary-container": "#fe932c",
+                        "on-primary-fixed-variant": "#574333",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#3a3b3b",
+                        "surface-container-highest": "#eae1da",
+                        "primary-fixed-dim": "#dec1ac",
+                        "inverse-primary": "#dec1ac",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#464746"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "32px",
+                        "section-gap": "120px",
+                        "container-max": "1120px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Literata"],
+                        "display-lg": ["\"Source Serif 4\""],
+                        "headline-sm": ["\"Source Serif 4\""],
+                        "label-md": ["Work Sans"],
+                        "headline-md": ["\"Source Serif 4\""],
+                        "display-lg-mobile": ["\"Source Serif 4\""],
+                        "label-sm": ["Work Sans"],
+                        "body-md": ["Literata"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "body-md": ["17px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fff8f5;
+            color: #1f1b17;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .paper-texture {
+            background-image: url("assets/natural-paper.png");
+            opacity: 0.4;
+        }
+        .subtle-shadow {
+            box-shadow: 0 4px 20px rgba(74, 55, 40, 0.06);
+        }
+        .active-scale:active {
+            transform: scale(0.98);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed overflow-x-hidden">
+
+    <!-- Unified Responsive TopAppBar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-surface border-b border-outline-variant flex justify-center h-16 transition-all duration-300" id="navbar">
+        <div class="w-full max-w-container-max flex justify-between items-center px-margin-mobile md:px-gutter">
+            <div class="flex items-center gap-4">
+                <button id="menu-btn" class="md:hidden text-primary active:scale-95 transition-transform p-2">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <a href="index.html" class="font-display-lg-mobile text-[24px] md:text-display-lg text-primary font-bold">The Manuscript</a>
+            </div>
+            <div class="hidden md:flex gap-gutter items-center">
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-400" href="portfolio.html">Essays</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-400" href="portfolio.html">Books</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-400" href="portfolio.html">Archive</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-400" href="about.html">About</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-400" href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="material-symbols-outlined text-primary active-scale">search</button>
+                <a href="about.html" class="material-symbols-outlined text-primary active-scale">account_circle</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-50 hidden transition-opacity duration-300 opacity-0">
+        <div class="absolute top-0 left-0 bottom-0 w-4/5 max-w-xs bg-surface p-6 flex flex-col gap-8 shadow-2xl transition-transform duration-300 -translate-x-full">
+            <div class="flex justify-between items-center">
+                <span class="font-display-lg-mobile text-primary font-bold">Menu</span>
+                <button id="close-menu-btn" class="material-symbols-outlined text-primary">close</button>
+            </div>
+            <div class="flex flex-col gap-6 font-label-md">
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="index.html">Home</a>
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="portfolio.html">Essays</a>
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="portfolio.html">Books</a>
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="portfolio.html">Archive</a>
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="about.html">About</a>
+                <a class="text-on-surface-variant hover:text-secondary py-2 border-b border-outline-variant/30" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="pt-32">
+        <section class="relative max-w-container-max mx-auto px-margin-mobile mb-section-gap overflow-hidden transition-all duration-1000 opacity-100 translate-y-0" id="hero">
+            <div class="max-w-[840px] mx-auto text-center">
+                <span class="font-label-md text-label-md text-secondary uppercase tracking-[0.2em] mb-6 block">Est. 2024</span>
+                <h1 class="font-display-lg text-display-lg md:text-[72px] md:leading-[80px] text-primary mb-8">
+                    Words that resonate.
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed max-w-[700px] mx-auto">
+                    Crafting narratives that explore the quiet intersection of human experience and historical depth. A dedicated workspace for the patient observation of life through the lens of long-form prose.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="portfolio.html" class="bg-primary text-on-primary px-10 py-4 font-label-md text-label-md rounded-lg active-scale transition-all duration-400 hover:bg-on-primary-fixed-variant text-center">
+                        View my work
+                    </a>
+                    <a href="portfolio.html" class="border border-secondary text-secondary px-10 py-4 font-label-md text-label-md rounded-lg active-scale transition-all duration-400 hover:bg-surface-container text-center">
+                        Read the Journal
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Work Section -->
+        <section class="bg-surface-container py-section-gap border-y border-outline-variant/30 transition-all duration-1000 opacity-100 translate-y-0" id="featured">
+            <div class="max-w-container-max mx-auto px-margin-mobile">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="font-headline-md text-headline-md text-primary">Featured Work</h2>
+                        <div class="h-1 w-12 bg-secondary mt-2"></div>
+                    </div>
+                    <a class="font-label-md text-label-md text-secondary border-b border-secondary hover:opacity-70 transition-opacity" href="portfolio.html">Explore Archive</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Main Featured Essay -->
+                    <a href="portfolio.html" class="group block">
+                        <div class="bg-surface p-8 rounded-xl h-full flex flex-col justify-between border border-transparent hover:border-outline-variant transition-all duration-500 subtle-shadow">
+                            <div>
+                                <div class="flex items-center gap-4 mb-6">
+                                    <span class="font-label-sm text-label-sm px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full">ESSAY</span>
+                                    <span class="font-label-sm text-label-sm text-outline">12 min read</span>
+                                </div>
+                                <h3 class="font-headline-sm text-headline-sm text-primary mb-4 group-hover:text-secondary transition-colors">The Architecture of Silence: Finding Stillness in a Digital Age</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-4">
+                                    An exploration into the psychological necessity of quietude and how modern design can either facilitate or destroy our ability to think deeply. This long-form piece delves into the history of monastic spaces.
+                                </p>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-outline-variant pt-6">
+                                <span class="font-label-md text-label-md text-primary font-bold">Read Article</span>
+                                <span class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Secondary Project -->
+                    <a href="portfolio.html" class="group block">
+                        <div class="bg-surface p-8 rounded-xl h-full flex flex-col justify-between border border-transparent hover:border-outline-variant transition-all duration-500 subtle-shadow">
+                            <div>
+                                <div class="flex items-center gap-4 mb-6">
+                                    <span class="font-label-sm text-label-sm px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full">BOOK PROJECT</span>
+                                </div>
+                                <h3 class="font-headline-sm text-headline-sm text-primary mb-3 group-hover:text-secondary transition-colors">Echoes of the Library</h3>
+                                <p class="font-label-sm text-label-sm text-outline mb-4 italic">Publication pending, 2025</p>
+                                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-4">
+                                    A curated collection of short stories centered around lost volumes and the people who seek them. Exploring the intersection of memory and literature.
+                                </p>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-outline-variant pt-6">
+                                <span class="font-label-md text-label-md text-primary font-bold">Details</span>
+                                <span class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Critique -->
+                    <a href="portfolio.html" class="group block">
+                        <div class="bg-surface p-8 rounded-xl h-full flex flex-col justify-between border border-transparent hover:border-outline-variant transition-all duration-500 subtle-shadow">
+                            <div>
+                                <div class="flex items-center gap-4 mb-6">
+                                    <span class="font-label-sm text-label-sm px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full">CRITIQUE</span>
+                                </div>
+                                <h3 class="font-headline-sm text-headline-sm text-primary mb-3 group-hover:text-secondary transition-colors">Minimalism as Discipline</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-4">
+                                    Reviewing the impact of the 'less is more' philosophy on 21st-century editorial standards. How brevity became a tool for profound communication.
+                                </p>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-outline-variant pt-6">
+                                <span class="font-label-md text-label-md text-primary font-bold">Read Critique</span>
+                                <span class="material-symbols-outlined text-secondary group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Craft Section -->
+        <section class="py-section-gap max-w-container-max mx-auto px-margin-mobile transition-all duration-1000 opacity-100 translate-y-0" id="about">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="relative aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden group">
+                    <img class="w-full h-full object-cover grayscale contrast-125 transition-transform duration-700 group-hover:scale-105" alt="A sophisticated portrait of a writer in a study" src="assets/home_portrait.jpg">
+                    <div class="absolute inset-0 border-[24px] border-surface pointer-events-none"></div>
+                </div>
+                <div class="max-w-[480px]">
+                    <h2 class="font-headline-md text-headline-md text-primary mb-6">A commitment to the craft.</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        I believe that every sentence is a structural unit of truth. My work focuses on high-end editorial content, ghostwriting for industry leaders, and personal essays that challenge the status quo of rapid-fire consumption.
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-8 opacity-80">
+                        Based in a quiet corner of the Pacific Northwest, I collaborate with publishers and brands who value depth over volume, and permanence over virality.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-md text-label-md">Editorial Strategy</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-md text-label-md">Narrative Non-Fiction</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-md text-label-md">Brand Storytelling</span>
+                        </li>
+                    </ul>
+                    <a class="inline-flex items-center gap-4 text-primary font-bold font-label-md group" href="about.html">
+                        My Story
+                        <span class="h-px w-8 bg-secondary group-hover:w-16 transition-all duration-500"></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Call to Action Section -->
+        <section class="bg-primary py-section-gap relative overflow-hidden transition-all duration-1000 opacity-100 translate-y-0" id="cta">
+            <div class="paper-texture absolute inset-0"></div>
+            <div class="max-w-[720px] mx-auto px-margin-mobile text-center relative z-10">
+                <h2 class="font-display-lg text-display-lg text-on-primary mb-6">Have a story to tell?</h2>
+                <p class="font-body-lg text-body-lg text-on-primary-container mb-10">
+                    Currently accepting new commissions for 2025. Let’s create something that lasts.
+                </p>
+                <div class="flex justify-center">
+                    <a href="contact.html" class="bg-secondary-container text-on-secondary-container px-12 py-5 font-label-md text-label-md rounded-full font-bold active-scale transition-all hover:shadow-lg text-center">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-20 bg-surface-container px-margin-mobile">
+        <div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-gutter">
+            <div class="font-label-md text-label-md uppercase tracking-widest text-secondary font-bold">The Manuscript</div>
+            <div class="flex gap-gutter">
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors active:underline" href="portfolio.html">Journal</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors active:underline" href="contact.html">Contact</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors active:underline" href="#">RSS</a>
+            </div>
+            <div class="font-body-md text-body-md text-outline">
+                © 2024 Literary Arts. Crafted for the written word.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Navigation Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+
+            // Sticky Header Fade and Shadow
+            const nav = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    nav.classList.add('shadow-md');
+                    nav.style.backgroundColor = 'rgba(255, 248, 245, 0.95)';
+                    nav.style.backdropFilter = 'blur(12px)';
+                } else {
+                    nav.classList.remove('shadow-md');
+                    nav.style.backgroundColor = '#fff8f5';
+                    nav.style.backdropFilter = 'none';
+                }
+            });
+
+            // Mobile menu drawer toggle
+            const menuBtn = document.getElementById('menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const drawer = mobileMenu.querySelector('div');
+
+            const openDrawer = () => {
+                mobileMenu.classList.remove('hidden');
+                setTimeout(() => {
+                    mobileMenu.classList.add('opacity-100');
+                    drawer.classList.remove('-translate-x-full');
+                }, 10);
+            };
+
+            const closeDrawer = () => {
+                mobileMenu.classList.remove('opacity-100');
+                drawer.classList.add('-translate-x-full');
+                setTimeout(() => {
+                    mobileMenu.classList.add('hidden');
+                }, 300);
+            };
+
+            menuBtn.addEventListener('click', openDrawer);
+            closeMenuBtn.addEventListener('click', closeDrawer);
+            mobileMenu.addEventListener('click', (e) => {
+                if (e.target === mobileMenu) closeDrawer();
+            });
+        });
+    </script>
+
+</body>
+</html>
